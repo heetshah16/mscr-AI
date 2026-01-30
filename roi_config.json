@@ -1,0 +1,40 @@
+{
+  "frame_size": {
+    "width": 1280,
+    "height": 720
+  },
+  "truck_roi_polygon": [
+    [
+      268,
+      5
+    ],
+    [
+      273,
+      255
+    ],
+    [
+      559,
+      252
+    ],
+    [
+      553,
+      12
+    ],
+    [
+      264,
+      6
+    ]
+  ],
+  "entry_line": {
+    "p1": [
+      624,
+      212
+    ],
+    "p2": [
+      753,
+      124
+    ]
+  },
+  "conveyor_dir": "left_to_right",
+  "notes": "Auto ROI uses YOLO seg 'truck' mask; adjust manually if needed."
+}
